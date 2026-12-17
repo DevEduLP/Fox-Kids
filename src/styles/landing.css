@@ -683,11 +683,14 @@ body {
 @media (max-width: 768px) {
   #navbar {
     position: relative;
+    z-index: 50;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     padding: 1rem 1.25rem;
     margin-top: 0;
+    animation: none;
+    transform: none;
   }
 
   #navbar .logo img {
@@ -710,18 +713,20 @@ body {
     align-items: center;
     gap: 1rem;
     padding: 1.5rem 1rem;
-    box-shadow: 0 12px 24px rgba(17, 22, 36, 0.12);
-    z-index: 15;
+    box-shadow: 0 12px 24px rgba(17, 22, 36, 0.14);
+    z-index: 40;
   }
 
   #navbar .links.open {
     display: flex;
+    background-color: #ffffff;
   }
 
   #navbar .btn-header {
     width: 100%;
     max-width: 220px;
   }
+  
 
   .hero-shape,
   .hero-shape2 {
