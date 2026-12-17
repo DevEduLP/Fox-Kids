@@ -1,4 +1,5 @@
 import kidGraduation from "../assets/kid_graduation.png";
+import kidLaptop from "../assets/kid_laptop.png";
 import avatarOne from "../assets/avatar1.png";
 import avatarSnd from "../assets/avatar2.png";
 import avatarTrd from "../assets/avatar3.png";
@@ -31,14 +32,17 @@ function Hero() {
           <div className="circle-blue">
             <img src={avatarTrd} alt="Avatar" />
           </div>
-          <p className="subtitle-avatar">+ 10.000 Alunos Formados. <span className="highlight-orange">Fox </span> 
-          <span className="highlight-green">Kids</span> Transforma Vidas</p>
+          <p className="subtitle-avatar"><bold className="bold">+ 10.000</bold> Alunos Formados. <span className="highlight-orange">Fox </span> 
+          <span className="highlight-green">Kids</span> é Agora!</p>
         </div>
       </div>
 
       <div className="hero-image-wrapper">
         <div className="hero-shape">
           <img src={kidGraduation} alt="Aluno com chapéu de formatura" />
+        </div>
+        <div className="hero-shape2">
+          <img src={kidLaptop} alt="Adolescente com Notebook" />
         </div>
       </div>
     </div>
