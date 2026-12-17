@@ -1,6 +1,6 @@
 # Fox Kids - Projeto Prático
 
-Essa landing page foi desenvolvida para fim de estudos. A empresa Fox Kids é uma empresa fictícia de minha autoria.
+Essa landing page foi desenvolvida para fins de estudos. A empresa Fox Kids é uma empresa fictícia de minha autoria.
 
 Usei como Stack o React e Vite, para a prática e desenvolvimento desse site.
 
